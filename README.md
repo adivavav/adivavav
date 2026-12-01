@@ -24,7 +24,7 @@ I'm an Information Systems student with a passion for data analytics, frontend d
 
 | [Grocerly](https://github.com/adivavav/Grocerly) | [KITABANTU](https://github.com/adivavav/KITABANTU) |
 | --- | --- |
-| <img src="assets/Grocerly.png" width="300" alt="Grocerly conceptual pixel illustration"> | <img src="assets/KITABANTU.png" width="300" alt="KITABANTU conceptual pixel illustration"> |
+| <p align="center"><img src="assets/Grocerly.png" width="300" alt="Grocerly conceptual pixel illustration"></p> | <p align="center"><img src="assets/KITABANTU.png" width="300" alt="KITABANTU conceptual pixel illustration"></p> |
 | **Group Academic Project** · An Android application for managing shopping lists, tracking spending, and visualizing purchasing insights. | **Group Academic Project** · A web-based donation platform connecting donors with fundraising programs through a centralized management system. |
 | Shopping List Management · Budget Tracking · Spending Insights · Local Data Storage | Donation Programs · Donation History · User Management · Admin Dashboard |
 | **Built with** · Kotlin · Room · SQLite · XML | **Built with** · Laravel · PHP · MySQL · Blade |
