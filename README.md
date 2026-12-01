@@ -29,6 +29,11 @@ I'm an Information Systems student with a passion for data analytics, frontend d
 | Shopping List Management · Budget Tracking · Spending Insights · Local Data Storage | Donation Programs · Donation History · User Management · Admin Dashboard |
 | **Built with** · Kotlin · Room · SQLite · XML | **Built with** · Laravel · PHP · MySQL · Blade |
 
+### More Projects
+
+- [Event Ticketing Platform](https://github.com/adivavav/event_ticket) · Event booking and transaction administration.
+- [MyNote](https://github.com/adivavav/MyNote) · An Android note-taking learning project.
+
 ## <img src="assets/star.png" width="24" alt=""> Tech Constellations — Skills & Technologies
 
 <picture>
@@ -69,3 +74,15 @@ Last successful update (UTC) · 2026-11-30T16:58:55+00:00
 Let's connect and create something meaningful.
 
 ![adiva · The Digital Ocean, with kuva and kian](assets/footer.png)
+
+## Profile Navigation and Statistics
+
+```mermaid
+flowchart LR
+    V["GitHub profile visitor"] --> R["Profile README"]
+    R --> P["Featured and supporting project links"]
+    R --> S["Public statistics snapshot"]
+    A["Daily GitHub Actions workflow"] --> B["Read GitHub public data"]
+    B --> C["Validate and generate statistics files"]
+    C --> S
+```
