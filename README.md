@@ -74,16 +74,3 @@ Last successful update (UTC) · 2026-11-30T16:58:55+00:00
 Let's connect and create something meaningful.
 
 ![adiva · The Digital Ocean, with kuva and kian](assets/footer.png)
-
-## Profile Navigation and Statistics
-
-```mermaid
-%%{init: {"theme": "neutral"}}%%
-flowchart LR
-    V["GitHub profile visitor"] --> R["Profile README"]
-    R --> P["Featured and supporting project links"]
-    R --> S["Public statistics snapshot"]
-    A["Daily GitHub Actions workflow"] --> B["Read GitHub public data"]
-    B --> C["Validate and generate statistics files"]
-    C --> S
-```
