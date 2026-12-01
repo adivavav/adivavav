@@ -1,9 +1,9 @@
+<!-- Design by Diva -->
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-  <img src="assets/banner.gif" width="100%" alt="adiva · kuva aboard a pearl-sailed boat with kian in the twilight water">
+  <img src="assets/banner.gif" width="100%" alt="Syahtri Diva, Mahasiswa Sistem Informasi · kuva aboard a pearl-sailed boat with kian in the twilight water">
 </picture>
-
-*Navigating through data, design, and technology.*
 
 ## <img src="assets/shell.png" width="24" alt=""> Beneath the Surface — About Me
 
@@ -32,33 +32,9 @@ I'm an Information Systems student with a passion for data analytics, frontend d
 ## <img src="assets/star.png" width="24" alt=""> Tech Constellations — Skills & Technologies
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/constellations.png">
-  <img src="assets/constellations.gif" width="100%" alt="Three technology constellations with kuva beneath the stars">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.png">
+  <img src="assets/skills.gif" width="100%" alt="My Toolkit: HTML, CSS, Bootstrap, Tailwind CSS, Next.js, PHP, Laravel, Figma, Canva, Kotlin, Android Studio, SPSS, MySQL, C++, VS Code">
 </picture>
-
-### My Toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | HTML, CSS, Bootstrap, Tailwind CSS, Next.js |
-| Backend | PHP, Laravel |
-| UI/UX & Creative Design | Figma, Canva |
-| Mobile Development | Kotlin, Android Studio |
-| Data & Database | SPSS, MySQL |
-| Programming & Tools | C++, VS Code |
-
-### Currently Exploring
-
-| Area | Technologies |
-| --- | --- |
-| Data Analytics | Python, Pandas, NumPy, Matplotlib, Google Colab |
-| Database | SQL, SQLite |
-| Web Development | JavaScript, React |
-| Programming | Java |
-| Version Control | Git, GitHub |
-
-**On My Radar** · Power BI, Tableau  
-**Previously Used** · Microsoft Excel
 
 ## <img src="assets/wave.png" width="24" alt=""> Waves of Progress — GitHub Statistics
 
@@ -93,6 +69,3 @@ Last successful update (UTC) · 2026-11-30T16:58:55+00:00
 Let's connect and create something meaningful.
 
 ![adiva · The Digital Ocean, with kuva and kian](assets/footer.png)
-
-Designed by adiva
-

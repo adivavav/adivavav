@@ -1,3 +1,4 @@
+# Design by Diva
 """Render original stepped pixel landscapes on a 400-pixel drawing grid."""
 from pathlib import Path
 from math import sin, cos, tau, pi

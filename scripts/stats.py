@@ -1,3 +1,4 @@
+# Design by Diva
 """Refresh public-only metrics. Prepare the entire snapshot before replacing files."""
 import json
 import os
@@ -68,9 +69,9 @@ def reef(days,animated):
         i=(date.fromisoformat(day)-origin).days
         cells.append(f'<rect x="{12+i//7*10}" y="{17+i%7*10}" width="8" height="8" fill="{COLORS[level]}"/>')
     motion='<animateTransform attributeName="transform" type="translate" values="0 0;20 -2;0 0" dur="10s" repeatCount="indefinite"/>' if animated else ''
-    coral='<g fill="none" stroke="#7994B3" stroke-width="2"><path d="M24 111v-14l-5 -5m5 10 6 -6m4 15v-9l4 -5m476 14v-15l-6 -5m6 9 6 -7m7 18v-9l4 -4"/></g>'
+    coral='<g fill="none" stroke="#D786B3" stroke-width="2"><path d="M24 111v-14l-5 -5m5 10 6 -6m4 15v-9l4 -5m476 14v-15l-6 -5m6 9 6 -7m7 18v-9l4 -4"/></g>'
     bubbles='<g fill="none" stroke="#9DBFD8"><circle cx="45" cy="95" r="1.5"/><circle cx="499" cy="92" r="2"/></g>'
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 111"><rect width="554" height="111" fill="#202B40"/>'+''.join(cells)+coral+bubbles+'<g>'+motion+'<path d="M260 98l5 -4h6l4 3 6 -3v8l-6 -3 -5 3h-6z" fill="#9DBFD8"/><path d="M265 95h5v1h-5z" fill="#F1D5E4"/><path d="M263 97h1v1h-1z" fill="#202B40"/></g></svg>'
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 111"><!-- Design by Diva --><rect width="554" height="111" fill="#202B40"/>'+''.join(cells)+coral+bubbles+'<g>'+motion+'<path d="M260 98l5 -4h6l4 3 6 -3v8l-6 -3 -5 3h-6z" fill="#9DBFD8"/><path d="M265 95h5v1h-5z" fill="#FFA8D7"/><path d="M263 97h1v1h-1z" fill="#202B40"/></g></svg>'
 def refresh(today=None):
     now=datetime.now(timezone.utc)
     names,langs=curated();days=calendar(today or now.date())
@@ -86,7 +87,7 @@ def refresh(today=None):
     readme=(ROOT/"README.md").read_text(encoding="utf8");begin="<!-- stats:start -->";end="<!-- stats:end -->"
     if readme.count(begin)!=1 or readme.count(end)!=1:raise ValueError("Missing statistics markers")
     files={"assets/reef.svg":reef(days,True),"assets/reef-static.svg":reef(days,False),
-           "assets/languages.svg":'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 3">'+''.join(rects)+'</svg>',
+           "assets/languages.svg":'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 3"><!-- Design by Diva -->'+''.join(rects)+'</svg>',
            "data/snapshot.json":json.dumps(dict(updated=stamp,repositories=names,language_bytes=langs,calendar=days),indent=2),
            "README.md":readme.split(begin)[0]+begin+"\n\n"+summary+"\n\n"+end+readme.split(end)[1]}
     with TemporaryDirectory(dir=ROOT) as staging:
