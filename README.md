@@ -78,6 +78,7 @@ Let's connect and create something meaningful.
 ## Profile Navigation and Statistics
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart LR
     V["GitHub profile visitor"] --> R["Profile README"]
     R --> P["Featured and supporting project links"]
