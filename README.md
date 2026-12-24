@@ -20,11 +20,6 @@ I'm an Information Systems student with a passion for data analytics, frontend d
 - **Frontend Development** · Building meaningful web experiences.
 - **UI/UX Design** · Designing intuitive digital experiences.
 
-## More Projects
-
-- [Event Ticketing Platform](https://github.com/adivavav/event_ticket) · Event booking and transaction administration.
-- [MyNote](https://github.com/adivavav/MyNote) · An Android note-taking learning project.
-
 ## <img src="assets/star.png" width="24" alt=""> Tech Constellations — Skills & Technologies
 
 <picture>
