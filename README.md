@@ -20,16 +20,7 @@ I'm an Information Systems student with a passion for data analytics, frontend d
 - **Frontend Development** · Building meaningful web experiences.
 - **UI/UX Design** · Designing intuitive digital experiences.
 
-## <img src="assets/gem.png" width="24" alt=""> Collected Treasures — Featured Projects
-
-| [Grocerly](https://github.com/adivavav/Grocerly) | [KITABANTU](https://github.com/adivavav/KITABANTU) |
-| --- | --- |
-| <p align="center"><img src="assets/Grocerly.png" width="300" alt="Grocerly conceptual pixel illustration"></p> | <p align="center"><img src="assets/KITABANTU.png" width="300" alt="KITABANTU conceptual pixel illustration"></p> |
-| **Group Academic Project** · An Android application for managing shopping lists, tracking spending, and visualizing purchasing insights. | **Group Academic Project** · A web-based donation platform connecting donors with fundraising programs through a centralized management system. |
-| Shopping List Management · Budget Tracking · Spending Insights · Local Data Storage | Donation Programs · Donation History · User Management · Admin Dashboard |
-| **Built with** · Kotlin · Room · SQLite · XML | **Built with** · Laravel · PHP · MySQL · Blade |
-
-### More Projects
+## More Projects
 
 - [Event Ticketing Platform](https://github.com/adivavav/event_ticket) · Event booking and transaction administration.
 - [MyNote](https://github.com/adivavav/MyNote) · An Android note-taking learning project.
